@@ -1,1 +1,1 @@
-(c) SmallTeam
+&copy; SmallTeam
